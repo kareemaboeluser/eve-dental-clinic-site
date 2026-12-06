@@ -91,17 +91,6 @@ export function App() {
               </p>
             </div>
 
-            <div className="e-rail-block">
-              <p className="e-rail-label">الحضور</p>
-              <p className="e-hours-mini">
-                الأحد – الخميس
-                <br />
-                ١٠ ص – ٤ م &nbsp;·&nbsp; ٦ م – ٩ م
-                <br />
-                الجمعة والسبت: مغلق
-              </p>
-            </div>
-
             <a
               className="e-fb"
               href="https://www.facebook.com/EveDentalClinic/"
@@ -200,8 +189,8 @@ export function App() {
                 0155 112 0206
               </a>
               <p className="e-contact-line">
-                الاتصال على الرقم أعلاه لحجز موعد. العنوان: برج ٢٤ بفاريا تاورز، الشارع التجاري،
-                زهراء المعادي.
+                الاتصال على الرقم أعلاه لحجز موعد. العنوان في العمود الجانبي، والمواعيد في القسم
+                السابق.
               </p>
             </div>
           </section>

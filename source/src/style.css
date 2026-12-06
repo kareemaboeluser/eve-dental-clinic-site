@@ -22,7 +22,7 @@
 .e-skip:focus{inset-inline-start:12px}
 
 /* shell */
-.e-shell{display:grid;grid-template-columns:minmax(0,1fr) 340px;max-width:1400px;margin:auto}
+.e-shell{display:grid;grid-template-columns:340px minmax(0,1fr);max-width:1400px;margin:auto}
 
 /* rail */
 .e-rail{border-inline-start:1px solid var(--rule);background:var(--paper)}

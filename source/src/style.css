@@ -1,0 +1,794 @@
+/* ============================================================
+   Eve Dental Clinic — warm room concept
+   Display: Baloo Bhaijaan 2 (OFL) · Text: Cairo (OFL)
+   ============================================================ */
+@font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('./fonts/BalooBhaijaan2-400-arabic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('./fonts/BalooBhaijaan2-400-latin.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('./fonts/BalooBhaijaan2-600-arabic.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('./fonts/BalooBhaijaan2-600-latin.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('./fonts/BalooBhaijaan2-700-arabic.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('./fonts/BalooBhaijaan2-700-latin.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Cairo';
+    src: url('./fonts/Cairo-400-arabic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: 'Cairo';
+    src: url('./fonts/Cairo-400-latin.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Cairo';
+    src: url('./fonts/Cairo-600-arabic.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: 'Cairo';
+    src: url('./fonts/Cairo-600-latin.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Cairo';
+    src: url('./fonts/Cairo-700-arabic.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+    font-family: 'Cairo';
+    src: url('./fonts/Cairo-700-latin.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#root .file-card {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    gap: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #fdf8f4;
+    color: #2a2020;
+}
+
+.eve-page {
+    --eve-paper: #fdf8f4;
+    --eve-white: #ffffff;
+    --eve-ink: #2a2020;
+    --eve-ink-2: #4a3a36;
+    --eve-muted: #7d6a63;
+    --eve-clay: #b4644e;
+    --eve-clay-deep: #8f4c3a;
+    --eve-sand: #f2e4d8;
+    --eve-sand-2: #e8d3c2;
+    --eve-line: rgba(42, 32, 32, 0.14);
+    --eve-line-soft: rgba(42, 32, 32, 0.07);
+    --eve-display: 'Baloo Bhaijaan 2', 'Cairo', system-ui, sans-serif;
+    --eve-text: 'Cairo', system-ui, sans-serif;
+
+    position: relative;
+    direction: rtl;
+    text-align: right;
+    background: var(--eve-paper);
+    color: var(--eve-ink);
+    font-family: var(--eve-text);
+    font-size: 16px;
+    line-height: 1.85;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+}
+
+.eve-page *,
+.eve-page *::before,
+.eve-page *::after {
+    box-sizing: border-box;
+}
+.eve-page :where(p, h1, h2, h3, h4, ul, ol, li, figure, address) {
+    margin: 0;
+    padding: 0;
+}
+.eve-page ul,
+.eve-page ol {
+    list-style: none;
+}
+.eve-page :where(a) {
+    color: inherit;
+    text-decoration: none;
+}
+.eve-page :focus-visible {
+    outline: 2px solid var(--eve-clay);
+    outline-offset: 3px;
+}
+
+.eve-top,
+.eve-hero,
+.eve-strip,
+.eve-sec,
+.eve-place,
+.eve-foot {
+    padding-inline: max(clamp(20px, 5vw, 28px), calc((100% - 1180px) / 2));
+}
+
+/* ---------- top ---------- */
+.eve-top {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    padding-block: 18px;
+    border-bottom: 1px solid var(--eve-line);
+}
+.eve-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-inline-end: auto;
+}
+.eve-brand__mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: var(--eve-clay);
+    color: #fff6f0;
+    font-family: var(--eve-display);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1;
+    padding-top: 4px;
+}
+.eve-brand__text {
+    display: flex;
+    flex-direction: column;
+}
+.eve-brand__name {
+    font-family: var(--eve-display);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+.eve-brand__sub {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--eve-muted);
+}
+.eve-nav {
+    display: flex;
+    gap: 22px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--eve-ink-2);
+}
+.eve-nav a {
+    padding-block: 6px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.25s ease, color 0.25s ease;
+}
+.eve-nav a:hover {
+    color: var(--eve-clay);
+    border-bottom-color: var(--eve-clay);
+}
+.eve-topcta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 0 18px;
+    border-radius: 999px;
+    background: var(--eve-clay);
+    color: #fff6f0;
+    font-size: 13.5px;
+    font-weight: 700;
+    transition: background 0.25s ease, transform 0.2s ease;
+}
+.eve-topcta:hover {
+    background: var(--eve-clay-deep);
+    transform: translateY(-1px);
+}
+.eve-wa {
+    width: 17px;
+    height: 17px;
+    flex: none;
+}
+
+/* ---------- hero ---------- */
+.eve-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+    gap: clamp(26px, 5vw, 64px);
+    align-items: center;
+    padding-block: clamp(40px, 6vw, 76px);
+    background:
+        radial-gradient(120% 90% at 88% 0%, #f7e6d9 0%, rgba(253, 248, 244, 0) 58%),
+        var(--eve-paper);
+}
+.eve-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--eve-clay);
+    margin-bottom: 14px;
+}
+.eve-hero h1 {
+    font-family: var(--eve-display);
+    font-size: clamp(2.4rem, 5vw, 3.9rem);
+    font-weight: 700;
+    line-height: 1.42;
+    letter-spacing: -0.01em;
+}
+.eve-hero h1 span {
+    display: block;
+    color: var(--eve-clay);
+}
+.eve-lede {
+    margin-top: 18px;
+    max-width: 44ch;
+    font-size: clamp(15px, 1.6vw, 17px);
+    line-height: 1.95;
+    color: var(--eve-ink-2);
+}
+.eve-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+.eve-hero__fine {
+    margin-top: 16px;
+    font-size: 12.5px;
+    color: var(--eve-muted);
+    max-width: 42ch;
+}
+.eve-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 50px;
+    padding: 0 24px;
+    border-radius: 999px;
+    font-size: 14.5px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    transition: transform 0.2s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+.eve-btn:hover {
+    transform: translateY(-1px);
+}
+.eve-btn--solid {
+    background: var(--eve-clay);
+    color: #fff6f0;
+}
+.eve-btn--solid:hover {
+    background: var(--eve-clay-deep);
+}
+.eve-btn--ghost {
+    border-color: var(--eve-line);
+    color: var(--eve-ink);
+    background: rgba(255, 255, 255, 0.6);
+    font-variant-numeric: tabular-nums;
+}
+.eve-btn--ghost:hover {
+    border-color: var(--eve-clay);
+    color: var(--eve-clay);
+}
+
+/* ---------- 3D room cube ---------- */
+.eve-cube {
+    position: relative;
+    perspective: 1400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+.eve-cube__tilt {
+    width: min(78vw, 330px);
+    aspect-ratio: 1 / 1;
+    transform-style: preserve-3d;
+    transform: rotateX(calc(-12deg + var(--eve-tilt-x, 0deg))) rotateY(calc(-24deg + var(--eve-tilt-y, 0deg)));
+    transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+    touch-action: pan-y;
+}
+.eve-cube__spin {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    animation: eve-spin 46s ease-in-out infinite;
+}
+@keyframes eve-spin {
+    0%,
+    100% {
+        transform: rotateY(0deg);
+    }
+    50% {
+        transform: rotateY(-26deg);
+    }
+}
+.eve-face {
+    position: absolute;
+    margin: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 22px 40px -22px rgba(74, 40, 28, 0.5);
+    background: var(--eve-sand);
+    border: 6px solid #fff;
+}
+.eve-face img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.eve-face figcaption {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    padding: 18px 12px 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(to top, rgba(42, 24, 20, 0.72), rgba(42, 24, 20, 0));
+}
+.eve-face--front {
+    width: 64%;
+    aspect-ratio: 3 / 4;
+    inset-inline-start: 18%;
+    top: 14%;
+    transform: translateZ(46px);
+    z-index: 3;
+}
+.eve-face--right {
+    width: 42%;
+    aspect-ratio: 3 / 4;
+    inset-inline-start: 0%;
+    top: 48%;
+    transform: translateZ(6px) rotate(-2.5deg);
+    z-index: 2;
+}
+.eve-face--top {
+    width: 38%;
+    aspect-ratio: 4 / 3;
+    inset-inline-start: 60%;
+    top: 4%;
+    transform: translateZ(22px) rotate(2.5deg);
+    z-index: 1;
+}
+.eve-cube__note {
+    font-size: 11.5px;
+    color: var(--eve-muted);
+}
+
+/* ---------- strip ---------- */
+.eve-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding-block: 0 8px;
+}
+.eve-strip__cell {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px 18px;
+    border-radius: 16px;
+    background: #fff;
+    border: 1px solid var(--eve-line-soft);
+}
+.eve-strip__label {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--eve-muted);
+}
+.eve-strip__value {
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+/* ---------- sections ---------- */
+.eve-sec {
+    padding-block: clamp(46px, 6vw, 78px);
+}
+.eve-sec--tint {
+    background: linear-gradient(180deg, #f7ece3, var(--eve-paper));
+    border-radius: 28px;
+    margin-block: 10px;
+}
+.eve-sec__head {
+    max-width: 58ch;
+    margin-bottom: clamp(24px, 3.5vw, 38px);
+}
+.eve-sec__head h2,
+.eve-place h2 {
+    font-family: var(--eve-display);
+    font-size: clamp(1.6rem, 3.1vw, 2.3rem);
+    font-weight: 700;
+    line-height: 1.45;
+}
+.eve-sec__head p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--eve-muted);
+}
+
+/* ---------- services ---------- */
+.eve-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+.eve-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 22px 20px;
+    border-radius: 20px;
+    background: #fff;
+    border: 1px solid var(--eve-line-soft);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.eve-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--eve-sand-2);
+    box-shadow: 0 18px 30px -24px rgba(74, 40, 28, 0.55);
+}
+.eve-card__n {
+    font-family: var(--eve-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--eve-clay);
+}
+.eve-card h3 {
+    font-family: var(--eve-display);
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+.eve-card p {
+    font-size: 13.5px;
+    line-height: 1.85;
+    color: var(--eve-muted);
+}
+.eve-card__cta {
+    margin-top: auto;
+    padding-top: 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--eve-clay);
+    border-bottom: 1px solid rgba(180, 100, 78, 0.35);
+    align-self: flex-start;
+}
+.eve-card__cta:hover {
+    border-bottom-color: var(--eve-clay);
+}
+
+/* ---------- hours ---------- */
+.eve-hours {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+.eve-hour {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 10px;
+    border-radius: 14px;
+    background: #fff;
+    border: 1px solid var(--eve-line-soft);
+    text-align: center;
+    align-items: center;
+}
+.eve-hour__day {
+    font-family: var(--eve-display);
+    font-size: 15px;
+    font-weight: 700;
+}
+.eve-hour__slots {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--eve-ink-2);
+    font-variant-numeric: tabular-nums;
+}
+.eve-hour.is-closed {
+    background: transparent;
+    border-style: dashed;
+}
+.eve-hour.is-closed .eve-hour__slots {
+    color: var(--eve-muted);
+}
+.eve-note {
+    margin-top: 18px;
+    font-size: 12.5px;
+    color: var(--eve-muted);
+}
+
+/* ---------- gallery ---------- */
+.eve-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+.eve-gallery figure {
+    margin: 0;
+}
+.eve-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 18px;
+    background: var(--eve-sand);
+}
+.eve-gallery figcaption {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--eve-muted);
+}
+
+/* ---------- place ---------- */
+.eve-place {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(24px, 4vw, 56px);
+    padding-block: clamp(40px, 5vw, 66px);
+    margin-top: 10px;
+    background: #2a2020;
+    color: #f7ece3;
+    border-radius: 28px;
+}
+.eve-place address {
+    margin-top: 16px;
+    font-style: normal;
+    font-size: clamp(15px, 1.8vw, 17px);
+    line-height: 1.9;
+    color: #f0dfd3;
+}
+.eve-place__phone {
+    margin-top: 14px;
+    font-family: var(--eve-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+}
+.eve-place__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+.eve-place .eve-btn--ghost {
+    background: transparent;
+    border-color: rgba(247, 236, 227, 0.4);
+    color: #f7ece3;
+}
+.eve-place__aside {
+    border-inline-start: 1px solid rgba(247, 236, 227, 0.2);
+    padding-inline-start: clamp(18px, 3vw, 32px);
+}
+.eve-place__kicker {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(247, 236, 227, 0.65);
+    margin-bottom: 12px;
+}
+.eve-place__aside li {
+    position: relative;
+    padding-inline-start: 18px;
+    padding-block: 6px;
+    font-size: 14px;
+    color: #f0dfd3;
+}
+.eve-place__aside li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 2px;
+    top: 1.05em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--eve-clay);
+}
+.eve-place__fine {
+    margin-top: 14px;
+    font-size: 11.5px;
+    line-height: 1.8;
+    color: rgba(247, 236, 227, 0.6);
+}
+
+/* ---------- footer ---------- */
+.eve-foot {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: clamp(22px, 4vw, 44px);
+    padding-block: clamp(36px, 5vw, 58px);
+    font-size: 12.5px;
+    line-height: 1.9;
+    color: var(--eve-muted);
+}
+.eve-foot h3 {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--eve-ink);
+    margin-bottom: 10px;
+}
+.eve-foot li {
+    padding-block: 3px;
+}
+.eve-foot a {
+    color: var(--eve-ink-2);
+    border-bottom: 1px solid var(--eve-line);
+}
+
+/* ---------- reveal ---------- */
+.eve-reveal-ready [data-reveal] {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.eve-reveal-ready [data-reveal].is-in {
+    opacity: 1;
+    transform: none;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1000px) {
+    .eve-hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 34px;
+    }
+    .eve-cube {
+        order: -1;
+    }
+    .eve-cube__tilt {
+        width: min(66vw, 280px);
+    }
+    .eve-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .eve-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .eve-hours {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .eve-place {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .eve-place__aside {
+        border-inline-start: 0;
+        border-top: 1px solid rgba(247, 236, 227, 0.2);
+        padding-inline-start: 0;
+        padding-top: 20px;
+    }
+    .eve-foot {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .eve-nav {
+        display: none;
+    }
+}
+@media (max-width: 640px) {
+    .eve-top {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-block: 14px;
+    }
+    .eve-brand__name {
+        font-size: 17px;
+    }
+    .eve-cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .eve-hours {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .eve-gallery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .eve-gallery img {
+        aspect-ratio: 16 / 10;
+    }
+    .eve-hero__actions .eve-btn,
+    .eve-place__actions .eve-btn {
+        flex: 1 1 auto;
+    }
+    .eve-hero h1 {
+        font-size: clamp(2.05rem, 9vw, 2.7rem);
+    }
+    .eve-sec--tint,
+    .eve-place {
+        border-radius: 20px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .eve-page *,
+    .eve-page *::before,
+    .eve-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+    .eve-reveal-ready [data-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.eve-face--right figcaption,
+.eve-face--top figcaption {
+    display: none;
+}
+
+/* ---------- slim footer ---------- */
+.eve-foot--slim {
+    display: block;
+    padding-block: 26px 30px;
+    font-size: 11.5px;
+    line-height: 1.8;
+    color: var(--eve-muted);
+}
